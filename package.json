@@ -1,0 +1,25 @@
+{
+  "name": "groq-demo",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.0+sha512.6b865ad4b62a1d9842b61d674a393903b871d9244954f652b8842c2b553c72176b278f64c463e52d40fff8aba385c235c8c9ecf5cc7de4fd78b8bb6d49633ab6",
+  "dependencies": {
+    "fs-extra": "^11.3.1",
+    "groq": "^3.99.0",
+    "groq-js": "^1.17.3",
+    "json-nd": "^1.0.0",
+    "ndjson": "^2.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.3"
+  }
+}
